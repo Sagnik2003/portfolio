@@ -64,7 +64,7 @@
       <span class="page-hero-tag">Research</span>
       <h1 class="page-hero-title">Publications</h1>
       <p class="page-hero-subtitle">
-        Peer-reviewed research from my M.Tech work at IIT Bhubaneswar.
+        Research from my M.Tech work at IIT Bhubaneswar.
       </p>
       <div class="breadcrumb">
         <a href="index.html">Home</a>
@@ -83,47 +83,51 @@
         <article class="card pub-bar">
           <div class="pub-side">
             <div class="pub-venue">CVPR 2027<small>Conference Paper</small></div>
-            <span class="pub-status">Submitted &middot; Under review</span>
+            <span class="pub-status"><i></i>Submitted &middot; Under review</span>
             <p class="pub-note">Not yet accepted. Full paper and implementation details will be released after the decision.</p>
           </div>
           <div class="pub-main">
             <h2 class="pub-title">LUMEN-PAR: Lighting-adaptive Unified Multimodal Evaluation Network for Pedestrian Attribute Recognition</h2>
-            <p class="pub-authors"><strong>Sagnik Kayal</strong> (first author) and Debi Prosad Dogra (corresponding author)</p>
+            <div class="pub-people">
+              <span class="pub-person"><strong>Sagnik Kayal</strong><em>First author</em></span>
+              <span class="pub-person"><strong>Debi Prosad Dogra</strong><em>Corresponding author</em></span>
+            </div>
             <p class="pub-affil">IIT Bhubaneswar &middot; in collaboration with the Korea Institute of Science and Technology (KIST)</p>
             <p class="pub-summary">
               A single model for pedestrian attribute recognition that handles both images and videos, in normal and low-light conditions.
               Evaluated on seven benchmarks built from PETA, RAPv1, MARS-Attribute and VAST-PAR, with the largest gains on dark inputs.
             </p>
+            <div class="pub-results-head">Key results <span>mean accuracy (mA) unless stated</span></div>
             <div class="pub-results">
               <div class="pub-stat">
+                <span class="pub-stat-label">VAST-PAR (low-light images)</span>
                 <span class="pub-stat-value">81.61 mA</span>
                 <span class="pub-stat-delta">+5.98 over PromptPAR</span>
-                <span class="pub-stat-label">VAST-PAR (low-light images)</span>
               </div>
               <div class="pub-stat">
+                <span class="pub-stat-label">VAST-PAR (low-light videos)</span>
                 <span class="pub-stat-value">85.02 mA</span>
                 <span class="pub-stat-delta">+3.59 over VTF</span>
-                <span class="pub-stat-label">VAST-PAR (low-light videos)</span>
               </div>
               <div class="pub-stat">
+                <span class="pub-stat-label">Mixed-illumination images</span>
                 <span class="pub-stat-value">86.69 mA</span>
                 <span class="pub-stat-delta">+3.28 over PromptPAR</span>
-                <span class="pub-stat-label">Mixed-illumination images</span>
               </div>
               <div class="pub-stat">
+                <span class="pub-stat-label">Mixed-illumination videos</span>
                 <span class="pub-stat-value">82.90 mA</span>
                 <span class="pub-stat-delta">+7.15 over VTFPAR++</span>
-                <span class="pub-stat-label">Mixed-illumination videos</span>
               </div>
               <div class="pub-stat">
+                <span class="pub-stat-label">RAPv1 (images)</span>
                 <span class="pub-stat-value">88.34 mA</span>
                 <span class="pub-stat-delta">Best mA</span>
-                <span class="pub-stat-label">RAPv1 (images)</span>
               </div>
               <div class="pub-stat">
+                <span class="pub-stat-label">MARS-Attribute (videos)</span>
                 <span class="pub-stat-value">86.33 F1</span>
                 <span class="pub-stat-delta">94.39 Acc</span>
-                <span class="pub-stat-label">MARS-Attribute (videos)</span>
               </div>
             </div>
           </div>
