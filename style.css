@@ -2463,6 +2463,7 @@ section {
 }
 
 .pub-stat-delta {
+  white-space: nowrap;
   font-size: 0.74rem;
   font-weight: 700;
   color: var(--forest-700);
@@ -2502,5 +2503,6 @@ section {
 }
 
 @media (max-width: 480px) {
+  .pub-stat-delta { white-space: normal; }
   .pub-results { grid-template-columns: minmax(0, 1fr); }
 }
