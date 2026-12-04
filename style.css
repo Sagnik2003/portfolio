@@ -2418,7 +2418,7 @@ section {
 
 .pub-results {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0.9rem;
 }
 
@@ -2453,9 +2453,16 @@ section {
   color: var(--sea-green);
 }
 
-.pub-stat-delta {
-  align-self: flex-start;
+.pub-stat-wide { grid-column: span 2; }
+
+.pub-stat-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
   margin-top: 0.15rem;
+}
+
+.pub-stat-delta {
   font-size: 0.74rem;
   font-weight: 700;
   color: var(--forest-700);
