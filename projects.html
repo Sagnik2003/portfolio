@@ -6,7 +6,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects | Sagnik Kayal</title>
-  <meta name="description" content="Research projects in Computer Vision, Multimodal AI, LLM Fine-Tuning, and Medical Imaging by Sagnik Kayal." />
+  <meta name="description" content="Projects in Computer Vision, Multimodal AI, RAG, LLM Fine-Tuning, and Medical Imaging by Sagnik Kayal." />
   
   <link href="style.css" rel="stylesheet" type="text/css" />
   <!-- Apply saved / system theme before first paint (no flash) -->
@@ -33,6 +33,7 @@
       <nav>
         <ul class="nav-links" id="navLinks">
           <li class="nav-item"><a href="skills.html">Key Skills</a></li>
+          <li class="nav-item"><a href="publications.html">Publications</a></li>
           <li class="nav-item"><a href="projects.html" class="active">Projects</a></li>
           <li class="nav-item"><a href="positions.html">Positions of Responsibility</a></li>
           <li class="nav-item"><a href="certifications.html">Certifications</a></li>
@@ -63,8 +64,8 @@
       <span class="page-hero-tag">Engineering &amp; Research</span>
       <h1 class="page-hero-title">Featured Projects</h1>
       <p class="page-hero-subtitle">
-        Deep learning research implementations across Computer Vision, Multimodal Vision-Language reasoning, 
-        and high-accuracy medical diagnostic pipelines.
+        Deep learning and applied ML work across Computer Vision, Multimodal Vision-Language reasoning, 
+        retrieval-augmented generation, industrial inspection, and medical diagnostic pipelines.
       </p>
       <div class="breadcrumb">
         <a href="index.html">Home</a>
@@ -80,25 +81,26 @@
 
       <div class="projects-grid">
 
-        <!-- 1. Illumination-Invariant Unified PAR (MTP) -->
+        <!-- 1. ArxivSage -->
         <div class="card project-card">
           <div class="project-top">
-            <span class="project-category">Computer Vision</span>
-            <span class="project-status">MTP / Work in Progress</span>
+            <span class="project-category">NLP / RAG</span>
+            <span class="project-status">Completed</span>
           </div>
-          <h2 class="project-title">Illumination-Invariant Unified Pedestrian Attribute Recognition</h2>
+          <h2 class="project-title">ArxivSage: Research Assistant for arXiv Papers</h2>
           <p class="project-summary">
-            Master's Thesis Project (MTP) focusing on robust attribute extraction across severe lighting variations and dynamic real-world scenes.
+            Retrieval-augmented assistant that answers research questions over 122k arXiv Computer Vision and NLP papers, with every claim cited.
           </p>
           <ul class="project-bullets">
-            <li>Developing a unified PAR model that generalizes across normal/low-light conditions and both image and video inputs.</li>
-            <li>Outperforming State-of-the-Art (SOTA) methods on major PAR benchmarks (PETA, RAP, MARS, VAST-PAR) with one shared architecture.</li>
+            <li>Built a fully local pipeline: Weaviate hybrid search (BM25 + vector), HyDE query expansion, and cross-encoder re-ranking to pick the top 6 papers.</li>
+            <li>Answers are generated only from retrieved sources, and questions outside the corpus are declined by an abstain gate. Includes a LangChain streaming chat UI with follow-up routing.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/ArxivSage" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
-            <span class="tech-tag">PyTorch</span>
-            <span class="tech-tag">Computer Vision</span>
-            <span class="tech-tag">PAR Benchmarks</span>
-            <span class="tech-tag">Representation Learning</span>
+            <span class="tech-tag">Weaviate</span>
+            <span class="tech-tag">HyDE</span>
+            <span class="tech-tag">Cross-Encoder Re-ranking</span>
+            <span class="tech-tag">LangChain</span>
           </div>
         </div>
 
@@ -116,6 +118,7 @@
             <li>Curated 144 images and 623 QA pairs across 4 escalating difficulty tiers: L1 (plainly visible), L2 (light inference), L3 (multi-clue reasoning), L4 (requires outside knowledge).</li>
             <li>Built a fully functional VQA model with a LangChain-powered conversational UI (with memory) and a human validation pipeline for quality control.</li>
           </ul>
+          <a class="project-link" href="https://sagnik2003.github.io/geovqa-review/" target="_blank" rel="noopener">View dataset review &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">LangChain</span>
             <span class="tech-tag">Multimodal AI</span>
@@ -138,6 +141,7 @@
             <li>Built a multimodal VQA system fusing CLIP vision/text encoders with a 4-bit quantized Phi-2 LLM.</li>
             <li>Designed a Dual-Attention Residual Bridge and applied LoRA-based PEFT fine-tuning for efficient cross-modal alignment.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/Bridge-VQA" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">CLIP</span>
             <span class="tech-tag">Phi-2 LLM</span>
@@ -160,6 +164,7 @@
             <li>Benchmarked CNN architectures on the HandPD hand-drawing dataset to detect early-stage Parkinson’s markers.</li>
             <li>Shipped a diagnostic GUI (Flask + Electron JS) with an integrated Ollama-powered chatbot for patient result interpretation.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/Parkinson-s-Disease-Detection-using-HandPD-data" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">CNN</span>
             <span class="tech-tag">Flask</span>
@@ -182,11 +187,81 @@
             <li>Built a zero-reference deep learning model for extreme low-light image and video enhancement, requiring no paired training data.</li>
             <li>Engineered an improved Retinex-based pipeline that restores visibility while suppressing noise artifacts.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/ELVE-Retinex" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">Zero-Reference</span>
             <span class="tech-tag">Retinex Theory</span>
             <span class="tech-tag">PyTorch</span>
             <span class="tech-tag">Low-Light CV</span>
+          </div>
+        </div>
+
+        <!-- Wafer Defect Triage -->
+        <div class="card project-card">
+          <div class="project-top">
+            <span class="project-category">Computer Vision</span>
+            <span class="project-status">Completed</span>
+          </div>
+          <h2 class="project-title">Wafer-Map Defect Classification on WM-811K (CNN vs ViT)</h2>
+          <p class="project-summary">
+            Classifies semiconductor wafer-map failure patterns into 9 classes, comparing a compact residual CNN against a small Vision Transformer, both trained from scratch.
+          </p>
+          <ul class="project-bullets">
+            <li>CNN reached 97.9% accuracy, 0.890 macro-F1 and 95.9% defect-detection recall on a held-out set split by lot, beating the ViT (96.3%, 0.822 macro-F1).</li>
+            <li>Split by lot to avoid leakage, handled 85% class imbalance with sqrt-count sampling, and used Grad-CAM to confirm the model attends to the defect regions.</li>
+          </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/wafer-defect-triage" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          <div class="project-tech">
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">CNN vs ViT</span>
+            <span class="tech-tag">Grad-CAM</span>
+            <span class="tech-tag">WM-811K</span>
+          </div>
+        </div>
+
+        <!-- TypeSmart -->
+        <div class="card project-card">
+          <div class="project-top">
+            <span class="project-category">NLP / Web App</span>
+            <span class="project-status">Completed</span>
+          </div>
+          <h2 class="project-title">TypeSmart: Autocorrect &amp; Autocomplete Web App</h2>
+          <p class="project-summary">
+            Real-time typing assistant that suggests corrections and next words as you type, similar to a mobile keyboard.
+          </p>
+          <ul class="project-bullets">
+            <li>Built from scratch with a Flask backend and separate endpoints for autocorrect (blue suggestions) and autocomplete (green suggestions).</li>
+            <li>Lightweight vanilla JS front end keeps suggestions responsive at typing speed and keeps the cursor active after a correction is applied.</li>
+          </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/TypeSmart" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          <div class="project-tech">
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Autocorrect</span>
+            <span class="tech-tag">Autocomplete</span>
+          </div>
+        </div>
+
+        <!-- Safety Analysis -->
+        <div class="card project-card">
+          <div class="project-top">
+            <span class="project-category">Applied ML</span>
+            <span class="project-status">Completed</span>
+          </div>
+          <h2 class="project-title">Safety Analysis of Campus Roads</h2>
+          <p class="project-summary">
+            Machine learning system that classifies a street scene as Safe, Risky or Dangerous from its image and surrounding context.
+          </p>
+          <ul class="project-bullets">
+            <li>Collected and labelled street images across the IIT Bhubaneswar campus under different times of day and lighting; the dataset is public on Kaggle.</li>
+            <li>Fused image features (manual Sobel, Laplacian and DoG kernels with pooling) with annotated context such as activity, vehicles and illumination, and compared 8 classical classifiers.</li>
+          </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/Safety-Analysis" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          <div class="project-tech">
+            <span class="tech-tag">Scikit-learn</span>
+            <span class="tech-tag">Feature Fusion</span>
+            <span class="tech-tag">Image Features</span>
+            <span class="tech-tag">Kaggle Dataset</span>
           </div>
         </div>
 
@@ -204,6 +279,7 @@
             <li>Implemented reduced VGG-16 and ResNet (both from scratch) and fine-tuned EfficientNet (transfer learning), reaching 98% accuracy classifying 3 tumor types plus healthy scans.</li>
             <li>Built a Residual U-Net from scratch for tumor segmentation, achieving a Jaccard score above 0.85.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/Brain-Tumor-detection-Using-MRI-imges" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">Residual U-Net</span>
             <span class="tech-tag">ResNet</span>
@@ -226,6 +302,7 @@
             <li>Built a Residual U-Net from scratch to segment large water bodies (lakes, rivers) from high-resolution satellite imagery.</li>
             <li>Achieved an average IoU/Jaccard score above 0.8 across rigorous test imagery.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/Segmentation-on-Satillite-Image-of-Water-Bodies" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">Satellite Imaging</span>
             <span class="tech-tag">Residual U-Net</span>
@@ -248,11 +325,34 @@
             <li>Implemented robust CNN architectures (VGG-16, ResNet) for COVID-19 detection from chest X-ray images.</li>
             <li>Achieved 97%+ accuracy classifying healthy vs. infected patients.</li>
           </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/COVID---CXR-4-data-classification" target="_blank" rel="noopener">View on GitHub &rarr;</a>
           <div class="project-tech">
             <span class="tech-tag">VGG-16</span>
             <span class="tech-tag">ResNet</span>
             <span class="tech-tag">Healthcare AI</span>
             <span class="tech-tag">Chest X-ray</span>
+          </div>
+        </div>
+
+        <!-- Pneumonia -->
+        <div class="card project-card">
+          <div class="project-top">
+            <span class="project-category">Healthcare Tech</span>
+            <span class="project-status">Completed</span>
+          </div>
+          <h2 class="project-title">Pneumonia Detection from Chest X-rays</h2>
+          <p class="project-summary">
+            Deep learning screening of chest radiographs to flag possible pneumonia patients.
+          </p>
+          <ul class="project-bullets">
+            <li>Trained and compared deep learning architectures to detect pneumonia from chest X-ray images.</li>
+          </ul>
+          <a class="project-link" href="https://github.com/Sagnik2003/Pneumonia-Detection" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+          <div class="project-tech">
+            <span class="tech-tag">CNN</span>
+            <span class="tech-tag">Healthcare AI</span>
+            <span class="tech-tag">Chest X-ray</span>
+            <span class="tech-tag">Transfer Learning</span>
           </div>
         </div>
 

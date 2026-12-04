@@ -28,7 +28,8 @@ theme with hand-generated watercolour artwork.
 | --- | --- |
 | **Home** | Introduction, the full academic timeline (school → B.Tech → M.Tech at IIT Bhubaneswar), and a portfolio directory |
 | **Key Skills** | Languages, ML/DL frameworks, research areas, tools and spoken languages |
-| **Projects** | Pedestrian Attribute Recognition (MTP), GeoVQA, Bridge-VQA, Parkinson's detection, ELVE-Retinex, brain-tumour segmentation and more |
+| **Publications** | LUMEN-PAR (submitted to CVPR 2027, under review): results summary only |
+| **Projects** | ArxivSage, GeoVQA, Bridge-VQA, TypeSmart, ELVE-Retinex, Safety Analysis, medical imaging projects and more |
 | **Positions of Responsibility** | Teaching Assistant (IIT Bhubaneswar), AstroML course instructor, and other roles |
 | **Certifications** | Coursera / DeepLearning.AI specialisations with verification links |
 | **Others** | Interests and notable achievements |
